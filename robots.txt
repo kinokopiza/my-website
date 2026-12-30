@@ -1,0 +1,4 @@
+Plain text
+
+User-agent:*
+Disallow: /
